@@ -1,0 +1,22 @@
+:root {
+  font-family: Arial, sans-serif;
+  color: white;
+  background-color: #020617;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  background: radial-gradient(circle at top, #172554, #020617 55%);
+}
